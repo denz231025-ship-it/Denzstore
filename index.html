@@ -3,151 +3,127 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#06172e">
-  <meta name="description" content="DENZ STORE — Rekber, jual beli, dan jasa game. Aman, cepat, terpercaya.">
-  <title>DENZ STORE | Official Store</title>
+  <meta name="theme-color" content="#06152d">
+  <title>DENZ STORE — Official Store</title>
   <style>
-    :root{--bg:#020b18;--panel:#071a31;--panel2:#0a213c;--line:#10456a;--cyan:#43caff;--cyan2:#159fe8;--text:#f2f8ff;--muted:#a9bfd3;--gold:#ffd35b}
+    :root{--bg:#031024;--panel:#071c36;--line:#123e61;--blue:#20bfff;--cyan:#57dcff;--white:#edf7ff;--muted:#a9bfd2}
     *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{margin:0;color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(ellipse at 50% 0%,#0c3761 0,#06172e 36%,var(--bg) 78%);line-height:1.6}
-    a{color:inherit;text-decoration:none}
-    .wrap{width:min(100% - 32px,760px);margin:auto}
-    header{text-align:center;padding:42px 0 26px}
-    .logo{width:154px;height:154px;margin:0 auto 22px;border-radius:50%;display:grid;place-items:center;font-size:48px;font-weight:1000;letter-spacing:-4px;color:#eafaff;background:radial-gradient(circle at 35% 25%,#48d7ff,#0755a0 48%,#03162d 70%);border:6px solid #06152b;outline:5px solid #079fe9;box-shadow:0 0 24px #00aaffaa,inset 0 0 22px #8de8ff88}
-    h1{font-size:clamp(28px,7vw,40px);line-height:1.15;margin:0 0 18px;font-weight:900;letter-spacing:-1px}
-    h1 span,.cyan{color:var(--cyan)}
-    .official{display:inline-block;border:1px solid #087bb5;background:#07315488;color:var(--cyan);padding:8px 20px;border-radius:30px;font-weight:800;letter-spacing:2px;font-size:13px}
-    .tagline{color:var(--muted);font-size:18px;margin:14px 0 0}
-    .panel{background:linear-gradient(145deg,#071a31ed,#06172bed);border:1px solid var(--line);border-radius:28px;padding:26px;margin:22px 0;box-shadow:0 14px 35px #0003}
-    .welcome{text-align:center;padding:28px 26px}
-    h2{font-size:24px;letter-spacing:1.5px;margin:0 0 18px}
-    .welcome h2{color:var(--cyan)}
-    .welcome p{font-size:17px;color:#c7d8e8;margin:7px 0}
-    .trust{border-top:1px solid #18334c;margin-top:24px;padding-top:20px;color:var(--cyan);font-weight:800;font-size:16px}
-    .links{display:grid;gap:18px;margin:28px 0}
-    .link-card{display:flex;align-items:center;gap:18px;background:linear-gradient(110deg,#08213c,#06172c);border:1px solid #10446b;border-radius:25px;padding:18px 20px;min-height:112px;transition:.2s}
-    .link-card:hover{transform:translateY(-2px);border-color:var(--cyan);box-shadow:0 0 18px #00aaff22}
-    .ico{width:72px;height:72px;flex:0 0 72px;border-radius:20px;background:#0a365b;border:1px solid #10527b;display:grid;place-items:center;font-size:34px}
-    .link-info{min-width:0;flex:1}
-    .eyebrow{font-size:12px;font-weight:900;letter-spacing:2px;color:var(--cyan);margin-bottom:3px}
-    .link-title{font-size:18px;font-weight:850;line-height:1.35}
-    .arrow{font-size:30px;color:var(--cyan);font-weight:900}
-    .section-title{display:flex;align-items:center;gap:14px;margin-bottom:22px}
-    .section-title .symbol{font-size:34px}
-    .section-title h2{margin:0;font-size:24px}
-    .fees{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-    .fee{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#09213b;border:1px solid #123c5d;border-radius:18px;padding:15px 16px;font-weight:800;color:#c6d8e8}
-    .fee strong{color:var(--cyan);font-size:23px;white-space:nowrap}
-    .service-list{display:grid;gap:12px;margin-top:20px}
-    .service{display:flex;align-items:center;gap:15px;background:#091d34;border-radius:18px;padding:17px}
-    .service .sico{font-size:29px}
-    .service .desc{flex:1}
-    .service b{display:block}
-    .service small{color:#829bb1}
-    .service strong{color:var(--cyan);white-space:nowrap}
-    .payment{display:flex;align-items:center;gap:18px;padding:20px;background:#09213b;border:1px solid #10446b;border-radius:22px}
-    .payment .ico{font-size:30px}
-    .ready{margin-left:auto;background:#073b5a;color:var(--cyan);font-size:12px;font-weight:900;padding:7px 13px;border-radius:20px}
-    .warning{border-color:#514522;background:linear-gradient(120deg,#171b1a,#081b2a);display:flex;gap:18px;align-items:center}
-    .warning .warnico{font-size:42px}
-    .warning b{color:var(--gold);font-size:18px}
-    .warning p{margin:4px 0 0;color:#c2cbd3}
-    footer{text-align:center;padding:24px 0 42px;color:#8197aa}
-    footer .alert{color:var(--gold);font-size:18px;font-weight:900}
-    footer .thanks{color:var(--cyan);font-weight:800;margin:12px 0}
-    footer small{opacity:.65}
-    @media(max-width:480px){header{padding-top:36px}.logo{width:140px;height:140px}.panel{padding:22px 18px;border-radius:24px}.link-card{padding:15px;gap:14px;min-height:100px}.ico{width:62px;height:62px;flex-basis:62px;font-size:29px}.link-title{font-size:16px}.eyebrow{font-size:11px}.fees{gap:10px}.fee{padding:13px 12px;font-size:14px}.fee strong{font-size:20px}.section-title h2{font-size:21px}}
+    body{margin:0;background:radial-gradient(ellipse at 50% 0,#0b3970 0,#061a35 42%,var(--bg) 100%);color:var(--white);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    .wrap{width:min(100% - 28px,680px);margin:auto;padding:30px 0 24px}
+    header{text-align:center;padding:8px 8px 24px}
+    .logo{width:128px;height:128px;object-fit:contain;border-radius:50%;border:3px solid var(--blue);box-shadow:0 0 24px #009dff88;background:#06152d}
+    h1{font-size:clamp(27px,7vw,38px);line-height:1.15;margin:14px 0 8px;letter-spacing:.5px}
+    h1 span,.accent{color:var(--cyan)}
+    .badge{display:inline-block;border:1px solid #087bb0;background:#062b4c;color:var(--cyan);border-radius:99px;padding:5px 14px;font-size:12px;font-weight:800;letter-spacing:1.3px}
+    .tagline{color:#b8d1e7;margin:9px 0 0}
+    .panel,.link-card{background:linear-gradient(145deg,#081e39ee,#06162cee);border:1px solid var(--line);border-radius:20px;box-shadow:0 10px 28px #0003}
+    .welcome{padding:22px 18px;text-align:center;margin:0 0 18px}
+    .welcome h2{color:var(--cyan);font-size:23px;margin:0 0 10px}
+    .welcome p{margin:7px 0;color:#c7d9e8}
+    .trust{border-top:1px solid #173653;margin-top:16px;padding-top:13px;color:var(--cyan);font-weight:750}
+    .links{display:grid;gap:11px;margin:18px 0}
+    .link-card{display:flex;align-items:center;gap:13px;padding:13px 15px;color:inherit;text-decoration:none;min-height:78px;transition:.15s}
+    .link-card:active{transform:scale(.99);border-color:var(--cyan)}
+    .ico{width:48px;height:48px;flex:0 0 48px;border-radius:14px;background:#07345a;border:1px solid #14527a;display:grid;place-items:center;font-size:25px}
+    .link-copy{min-width:0;flex:1}
+    .eyebrow{display:block;color:var(--cyan);font-size:11px;font-weight:850;letter-spacing:1.4px}
+    .link-copy strong{display:block;font-size:16px;line-height:1.35}
+    .arrow{color:var(--cyan);font-size:26px;font-weight:800}
+    .section{padding:20px;margin:18px 0}
+    .section h2{margin:0 0 15px;font-size:22px;letter-spacing:.6px}
+    .fees{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+    .fee{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:12px;background:#092542;border:1px solid #123c5c;border-radius:13px;color:#c9dced;font-weight:700}
+    .fee b{color:var(--cyan);font-size:20px;white-space:nowrap}
+    .extra{margin-top:12px;display:grid;gap:9px}
+    .extra .fee{min-height:60px}
+    .payment{display:flex;align-items:center;gap:14px;padding:15px;background:#092542;border:1px solid #123c5c;border-radius:15px}
+    .payment .ico{font-size:24px}
+    .payment small{display:block;color:var(--muted)}
+    .status{margin-left:auto;color:var(--cyan);font-size:12px;font-weight:900}
+    .warning{border-color:#65552b;background:linear-gradient(145deg,#211d12,#0b1c2a);padding:17px;display:flex;gap:13px;align-items:center}
+    .warning .symbol{font-size:32px}
+    .warning strong{color:#ffd36a}
+    footer{text-align:center;color:#9ab0c2;font-size:13px;padding:16px 8px 8px}
+    footer strong{color:var(--cyan)}
+    @media(max-width:380px){.wrap{width:min(100% - 20px,680px)}.section{padding:15px}.fee{padding:10px;font-size:13px}.fee b{font-size:17px}.logo{width:112px;height:112px}}
   </style>
 </head>
 <body>
-  <header class="wrap">
-    <div class="logo" aria-label="Logo DENZ STORE">DS</div>
+<main class="wrap">
+  <header>
+    <img class="logo" src="tiger-logo.png" alt="Logo harimau DENZ STORE">
     <h1>DENZ <span>STORE</span></h1>
-    <div class="official">✓ OFFICIAL DENZ STORE</div>
+    <div class="badge">✓ OFFICIAL DENZ STORE</div>
     <p class="tagline">Rekber • Jual Beli • Jasa Game</p>
   </header>
 
-  <main class="wrap">
-    <section class="panel welcome">
-      <h2>✨ SELAMAT DATANG ✨</h2>
-      <p>Selamat datang di <b>Official Denz Store!</b></p>
-      <p>Pusat transaksi game terpercaya, cepat, dan anti ribet.</p>
-      <p>Utamakan keamanan bersama melalui layanan <b>Rekber resmi kami.</b></p>
-      <div class="trust">🔐 Aman &nbsp; • &nbsp; ⚡ Cepat &nbsp; • &nbsp; 🤝 Terpercaya</div>
-    </section>
+  <section class="panel welcome">
+    <h2>✨ SELAMAT DATANG ✨</h2>
+    <p>Selamat datang di <strong>Official Denz Store!</strong></p>
+    <p>Pusat transaksi game terpercaya, cepat, dan anti ribet.</p>
+    <p>Utamakan keamanan bersama melalui layanan <strong>Rekber resmi kami.</strong></p>
+    <div class="trust">🔐 Aman &nbsp; • &nbsp; ⚡ Cepat &nbsp; • &nbsp; 🤝 Terpercaya</div>
+  </section>
 
-    <section class="links" aria-label="Kontak dan tautan resmi">
-      <a class="link-title" data-link="whatsappMain" href="#"><div class="ico">💬</div><div class="link-info"><div class="eyebrow">WHATSAPP UTAMA</div><div class="link-title">WhatsApp Admin DENZ STORE</div></div><div class="arrow">›</div></a>
-      <a class="link-card" data-link="whatsappRekber" href="#"><div class="ico">🛡️</div><div class="link-info"><div class="eyebrow">WHATSAPP REKBER</div><div class="link-title">WhatsApp Rekber DENZ STORE</div></div><div class="arrow">›</div></a>
-      <a class="link-card" data-link="group" href="#"><div class="ico">🎮</div><div class="link-info"><div class="eyebrow">GROUP WHATSAPP</div><div class="link-title">GBI / JB ALL GAME DENZ STORE</div></div><div class="arrow">›</div></a>
-      <a class="link-card" data-link="tiktok" href="#"><div class="ico">🎮</div><div class="link-info"><div class="eyebrow">TIKTOK REAL DENZ</div><div class="link-title">TIKTOK DENZ STORE </div></div><div class="arrow">›</div></a>
-      <a class="link-card" data-link="channel" href="#"><div class="ico">🛒</div><div class="link-info"><div class="eyebrow">CHANNEL UTAMA</div><div class="link-title">Saluran Utama / Stock Denz Store</div></div><div class="arrow">›</div></a>
-      <a class="link-card" data-link="jpFree" href="#"><div class="ico">🛒</div><div class="link-info"><div class="eyebrow">JP FREE</div><div class="link-title">Saluran JP FREE Denz</div></div><div class="arrow">›</div></a>
-      <a class="link-card" data-link="ft CS PANZ 500P-2K" href="#"><div class="ico">📢</div><div class="link-info"><div class="eyebrow"></div><div class="link-title">SALURAN PANZ FT CS 500p – 2k </div></div><div class="arrow">›</div></a>
-    </section>
+  <nav class="links" aria-label="Kontak dan tautan DENZ STORE">
+    <a class="link-card" href="https://wa.me/6283133327480?text=Halo%20DENZ%20STORE%2C%20saya%20ingin%20bertanya." target="_blank" rel="noopener">
+      <span class="ico">💬</span><span class="link-copy"><span class="eyebrow">WHATSAPP UTAMA</span><strong>Admin DENZ STORE</strong></span><span class="arrow">›</span>
+    </a>
+    <a class="link-card" href="https://wa.me/6283133327480?text=Halo%20admin%2C%20saya%20ingin%20menghubungi%20layanan%20Rekber." target="_blank" rel="noopener">
+      <span class="ico">🛡️</span><span class="link-copy"><span class="eyebrow">WHATSAPP REKBER</span><strong>Hubungi Admin Rekber</strong></span><span class="arrow">›</span>
+    </a>
+    <a class="link-card" href="https://wa.me/6283133327480?text=Halo%20admin%2C%20minta%20link%20Group%20WhatsApp%20DENZ%20STORE." target="_blank" rel="noopener">
+      <span class="ico">🎮</span><span class="link-copy"><span class="eyebrow">GROUP WHATSAPP</span><strong>GBI / JB ALL GAME DENZ STORE</strong></span><span class="arrow">›</span>
+    </a>
+    <a class="link-card" href="https://wa.me/6283133327480?text=Halo%20admin%2C%20minta%20link%20TikTok%20DENZ%20STORE." target="_blank" rel="noopener">
+      <span class="ico">🎵</span><span class="link-copy"><span class="eyebrow">TIKTOK</span><strong>TikTok DENZ STORE</strong></span><span class="arrow">›</span>
+    </a>
+    <a class="link-card" href="https://wa.me/6283133327480?text=Halo%20admin%2C%20minta%20link%20Channel%20Utama%20DENZ%20STORE." target="_blank" rel="noopener">
+      <span class="ico">🛒</span><span class="link-copy"><span class="eyebrow">CHANNEL UTAMA</span><strong>Saluran Utama / Stock DENZ STORE</strong></span><span class="arrow">›</span>
+    </a>
+    <a class="link-card" href="https://wa.me/6283133327480?text=Halo%20admin%2C%20minta%20link%20saluran%20JP%20Free%20DENZ%20STORE." target="_blank" rel="noopener">
+      <span class="ico">🛍️</span><span class="link-copy"><span class="eyebrow">JP FREE</span><strong>Saluran JP FREE DENZ</strong></span><span class="arrow">›</span>
+    </a>
+    <a class="link-card" href="https://wa.me/6283133327480?text=Halo%20admin%2C%20minta%20link%20saluran%20FT%20Gabut." target="_blank" rel="noopener">
+      <span class="ico">📢</span><span class="link-copy"><span class="eyebrow">FT GABUT</span><strong>Saluran FANZ FT</strong></span><span class="arrow">›</span>
+    </a>
+  </nav>
 
-    <section class="panel">
-      <div class="section-title"><span class="symbol">🔰</span><h2>BIAYA ADMIN</h2></div>
-      <div class="fees">
-        <div class="fee"><span>0 – 5</span><strong>1K</strong></div>
-        <div class="fee"><span>6 – 29</span><strong>3K</strong></div>
-        <div class="fee"><span>30 – 99</span><strong>5K</strong></div>
-        <div class="fee"><span>100 – 299</span><strong>10K</strong></div>
-        <div class="fee"><span>300 – 499</span><strong>15K</strong></div>
-        <div class="fee"><span>500 – 699</span><strong>20K</strong></div>
-        <div class="fee"><span>700 – 999</span><strong>25K</strong></div>
-        <div class="fee"><span>1000+</span><strong>25K</strong></div>
-      </div>
-      <div class="service-list">
-        <div class="service"><span class="sico">🔄</span><div class="desc"><b>BT / TT OPEN</b><small>Biaya jasa</small></div><strong>15K</strong></div>
-        <div class="service"><span class="sico">⌛</span><div class="desc"><b>DELAY</b><small>Sesuai kondisi</small></div><strong>5K / 10K</strong></div>
-        <div class="service"><span class="sico">🔐</span><div class="desc"><b>JASA AMANIN AKUN</b><small>Anti HB</small></div><strong>15K</strong></div>
-      </div>
-    </section>
+  <section class="panel section">
+    <h2>🟩 BIAYA ADMIN</h2>
+    <div class="fees">
+      <div class="fee"><span>0–5</span><b>1K</b></div>
+      <div class="fee"><span>6–29</span><b>3K</b></div>
+      <div class="fee"><span>30–99</span><b>5K</b></div>
+      <div class="fee"><span>100–299</span><b>10K</b></div>
+      <div class="fee"><span>300–499</span><b>15K</b></div>
+      <div class="fee"><span>500–699</span><b>20K</b></div>
+      <div class="fee"><span>700–999</span><b>25K</b></div>
+      <div class="fee"><span>1000+</span><b>25K</b></div>
+    </div>
+    <div class="extra">
+      <div class="fee"><span>🔄 BT / TT OPEN</span><b>15K</b></div>
+      <div class="fee"><span>⏳ DELAY<br><small style="color:#91a9bd;font-weight:400">Sesuai kondisi</small></span><b>5K / 10K</b></div>
+      <div class="fee"><span>🔐 JASA AMANIN AKUN<br><small style="color:#91a9bd;font-weight:400">Anti HB</small></span><b>15K</b></div>
+    </div>
+  </section>
 
-    <section class="panel">
-      <div class="section-title"><span class="symbol">☮️</span><h2>PAYMENT</h2></div>
-      <div class="payment"><div class="ico">💳</div><div><b style="font-size:19px">DANA / QR</b><div style="color:var(--muted)">Metode pembayaran tersedia</div></div><span class="ready">READY</span></div>
-    </section>
+  <section class="panel section">
+    <h2>💳 PAYMENT</h2>
+    <div class="payment">
+      <span class="ico">💳</span><div><strong>DANA / QR</strong><small>Hubungi admin untuk detail pembayaran</small></div><span class="status">READY</span>
+    </div>
+  </section>
 
-    <section class="panel warning">
-      <div class="warnico">⚠️</div><div><b>TRANSAKSI BATAL</b><p>Jika transaksi dibatalkan, <strong>fee admin tetap terpotong.</strong></p></div>
-    </section>
-  </main>
+  <section class="panel warning">
+    <span class="symbol">⚠️</span><div><strong>TRANSAKSI BATAL</strong><br><span style="color:#c5d3df">Jika transaksi dibatalkan, fee admin tetap terpotong.</span></div>
+  </section>
 
-  <footer class="wrap">
-    <div style="width:70px;height:3px;margin:0 auto 22px;background:linear-gradient(90deg,transparent,var(--cyan),transparent)"></div>
-    <div class="alert">⚠️ Hati-hati penipuan!</div>
-    <p>Pastikan selalu bertransaksi melalui kontak resmi yang tertera di atas.</p>
-    <div class="thanks">Terima kasih telah berkunjung & mempercayai Denz Store! 💙</div>
-    <small>© 2026 Denz Store • Official</small>
+  <footer>
+    <p><strong>⚠️ Hati-hati penipuan!</strong><br>Pastikan transaksi hanya melalui kontak resmi di atas.</p>
+    <strong>Terima kasih telah berkunjung & mempercayai DENZ STORE! 💙</strong>
+    <p>© 2026 DENZ STORE • Official</p>
   </footer>
-
-  <script>
-    // GANTI tautan di bawah ini dengan tautan resmi milikmu.
-    // Nomor WhatsApp gunakan format internasional tanpa tanda +, contoh 6281234567890.
-    const LINKS = {
-      whatsappMain: "https://wa.me/6281234567890",
-      whatsappRekber: "https://wa.me/6281234567890",
-      group: "https://chat.whatsapp.com/GANTI_LINK_GRUP",
-      tiktok: "https://www.tiktok.com/@usernamekamu",
-      channel: "https://whatsapp.com/channel/GANTI_LINK_CHANNEL",
-      jpFree: "https://whatsapp.com/channel/GANTI_LINK_JPFREE",
-      ft: "https://whatsapp.com/channel/GANTI_LINK_FT"
-    };
-    document.querySelectorAll("[data-link]").forEach(a => {
-      const url = LINKS[a.dataset.link];
-      a.href = url;
-      a.target = "_blank";
-      a.rel = "noopener noreferrer";
-      a.addEventListener("click", e => {
-        if (!url || url.includes("GANTI_") || url.includes("usernamekamu") || url.includes("6281234567890")) {
-          e.preventDefault();
-          alert("Tautan belum diatur. Edit bagian LINKS di file index.html terlebih dahulu.");
-        }
-      });
-    });
-  </script>
+</main>
 </body>
 </html>
